@@ -1,0 +1,137 @@
+.question_3 {
+    width: 730px;
+    height: 354px;
+    position: relative;
+    left: 480px;
+    bottom: 370px;
+    margin-top: 100px;
+
+    &_question {
+        width: 632px;
+        height: 48px;
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 40px;
+        line-height: 48px;
+        color: #83888F;
+    }
+
+    &_icon {
+        position: absolute;
+        top: 7px;
+        left: 700px;
+        font-size: 40px;
+        color: #0E8784;
+    }
+}
+
+
+
+
+
+
+
+
+.answers_3 {
+    width: 730px;
+    height: 250px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 55px;
+
+    &_first {
+        width: 228px;
+        height: 250px;
+        background-color: #0E8784;
+        border-radius: 5px;
+    }
+
+    &_first_title {
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #fff;
+        margin: 25px 20px;
+    }
+
+    &_first_text {
+        width: 172px;
+        height: 78px;
+        font-family: 'Barlow';
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 26px;
+        color: #FEFCF7;
+        margin: 25px 20px;
+    }
+
+    &_first:hover {
+        background-color: #FDD6BA;
+        transition: all 0.5s ease;
+    }
+
+    &_second {
+        width: 228px;
+        height: 250px;
+        background-color: #F4F1EB;
+        border-radius: 5px;
+    }
+
+    &_second_title {
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #333D4B;
+        margin: 25px 20px;
+    }
+
+    &_second_text {
+        width: 172px;
+        height: 78px;
+        font-family: 'Barlow';
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 26px;
+        color: #333D4B;
+        margin: 25px 20px;
+    }
+
+    &_second:hover {
+        background-color: #FDD6BA;
+        transition: all 0.5s ease;
+    }
+
+    &_third {
+        width: 228px;
+        height: 250px;
+        background-color: #F4F1EB;
+        border-radius: 5px;
+    }
+
+    &_third_title {
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #333D4B;
+        margin: 25px 20px;
+    }
+
+    &_third_text {
+        width: 172px;
+        height: 78px;
+        font-family: 'Barlow';
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 26px;
+        color: #333D4B;
+        margin: 25px 20px;
+    }
+
+      &_third:hover {
+        background-color: #FDD6BA;
+        transition: all 0.5s ease;
+    }
+}

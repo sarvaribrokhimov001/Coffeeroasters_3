@@ -1,0 +1,126 @@
+.questions_intro {
+    width: 260px;
+    height: 356px;
+    background-color: #F2F2F2;
+    margin-top: 150px;
+
+    &_texts {
+        display: flex;
+        gap: 20px;
+        width: 230px;
+        height: 50px;
+        // border: 1px solid grey;
+        margin: 25px 15px;
+        padding: 5px;
+
+    }
+
+    &_texts:hover {
+        background-color: cyan;
+        transition: all 0.5s ease;
+    }
+
+    &_texts:active {
+        background-color: #0E8784;
+    }
+
+    &__text_num1 {
+        width: 30px;
+        height: 32px;
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #0E8784;
+    }
+
+    &__text_1 {
+        width: 152px;
+        height: 32px;
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #333D4B;
+    }
+
+    &__text_num2 {
+        width: 34px;
+        height: 32px;
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #83888F;
+    }
+
+    &__text_2 {
+        width: 130px;
+        height: 32px;
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #333D4B;
+    }
+
+    &__text_num3 {
+        width: 33px;
+        height: 32px;
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #83888F;
+    }
+
+    &__text_3 {
+        width: 111px;
+        height: 32px;
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #333D4B;
+    }
+
+    &__text_num4 {
+        width: 35px;
+        height: 32px;
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #83888F;
+    }
+
+    &__text_4 {
+        width: 164px;
+        height: 32px;
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #333D4B;
+    }
+
+    &__text_num5 {
+        width: 33px;
+        height: 32px;
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #83888F;
+    }
+
+    &__text_5 {
+        width: 126px;
+        height: 32px;
+        font-family: 'Fraunces';
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: #333D4B;
+    }
+}
